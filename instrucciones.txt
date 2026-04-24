@@ -1,0 +1,12 @@
+#instalar Flesk
+python -m pip install Flask
+
+
+#instalar pytest
+python -m pip install pytest
+
+
+#instalar selenium
+
+python -m pip install selenium
+
